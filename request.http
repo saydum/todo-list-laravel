@@ -1,0 +1,37 @@
+### Получить список всех задач
+GET http://127.0.0.1:8000/api/tasks
+Accept: application/json
+
+
+### Получить одну задачу
+GET http://127.0.0.1:8000/api/tasks/1
+Accept: application/json
+
+
+### Создать новую задачу
+POST http://127.0.0.1:8000/api/tasks
+Content-Type: application/json
+Accept: application/json
+
+{
+    "title": "Новая задача",
+    "description": "Описание задачи",
+    "status": "pending"
+}
+
+
+### Обновить задачу
+PUT http://127.0.0.1:8000/api/tasks/1
+Content-Type: application/json
+Accept: application/json
+
+{
+    "title": "Обновлённая задача",
+    "description": "Новое описание",
+    "status": "processing"
+}
+
+
+### Удалить задачу
+DELETE http://127.0.0.1:8000/api/tasks/1
+Accept: application/json
